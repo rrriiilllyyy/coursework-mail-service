@@ -1,0 +1,9 @@
+.gradle/
+build/
+.idea/
+*.iml
+out/
+
+# Локальные секреты и личные данные не публикуются.
+data/credentials.enc
+data/recipients.csv
